@@ -1,0 +1,8 @@
+{
+    "icons": {
+        "css": "/assets/icons/css.svg",
+        "html": "/assets/icons/html.svg",
+        "js": "/assets/icons/js.svg",
+        "react": "/assets/icons/react.svg"
+    }
+}
